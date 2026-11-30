@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "maps-scraper-app"
+version = "1.0.0"
+description = "Internet-only map scanner: OpenStreetMap + Overture + live Google Maps scraping, live map UI, completeness verification."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+overture = ["duckdb>=0.10"]
+
+[project.scripts]
+maps-scraper-app = "maps_scraper_app.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
